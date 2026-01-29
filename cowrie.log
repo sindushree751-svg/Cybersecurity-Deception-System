@@ -1,0 +1,144 @@
+2026-01-08T09:23:46.877017Z [-] Removing stale pidfile /home/vboxuser/cowrie/var/run/cowrie.pid
+2026-01-08T09:23:46.878499Z [-] Python Version 3.8.10 (default, Mar 18 2025, 20:04:55) [GCC 9.4.0]
+2026-01-08T09:23:46.878551Z [-] Twisted Version 20.3.0
+2026-01-08T09:23:46.878567Z [-] Cowrie Version 2.2.0
+2026-01-08T09:23:46.890248Z [-] Loaded output engine: jsonlog
+2026-01-08T09:23:46.893092Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 20.3.0 (/home/vboxuser/cowrie/cowrie-env/bin/python3.8 3.8.10) starting up.
+2026-01-08T09:23:46.893248Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2026-01-08T09:23:46.992822Z [-] CowrieSSHFactory starting on 2222
+2026-01-08T09:23:47.006663Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f0199c049a0>
+2026-01-08T09:23:47.083848Z [-] Ready to accept SSH connections
+2026-01-08T09:27:22.116029Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha1
+2026-01-08T09:27:22.116465Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha256
+2026-01-08T09:27:22.120058Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 192.168.56.103:34108 (192.168.56.101:2222) [session: 4d628f0dd376]
+2026-01-08T09:27:22.123376Z [HoneyPotSSHTransport,0,192.168.56.103] connection lost
+2026-01-08T09:27:22.123772Z [HoneyPotSSHTransport,0,192.168.56.103] Connection lost after 0 seconds
+2026-01-08T09:27:34.047696Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha1
+2026-01-08T09:27:34.048967Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha256
+2026-01-08T09:27:34.050556Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 192.168.56.103:53616 (192.168.56.101:2222) [session: b6245a0dc182]
+2026-01-08T09:27:34.052654Z [HoneyPotSSHTransport,1,192.168.56.103] Remote SSH version: b'SSH-2.0-OpenSSH_9.9p1 Debian-3'
+2026-01-08T09:27:34.064201Z [HoneyPotSSHTransport,1,192.168.56.103] SSH client hassh fingerprint: 0babd4b68a5f3757987be75fe35ad60a
+2026-01-08T09:27:34.068079Z [HoneyPotSSHTransport,1,192.168.56.103] kex alg, key alg: b'curve25519-sha256' b'ssh-rsa'
+2026-01-08T09:27:34.068213Z [HoneyPotSSHTransport,1,192.168.56.103] outgoing: b'aes128-ctr' b'hmac-sha2-512' b'none'
+2026-01-08T09:27:34.068294Z [HoneyPotSSHTransport,1,192.168.56.103] incoming: b'aes128-ctr' b'hmac-sha2-512' b'none'
+2026-01-08T09:27:34.078799Z [HoneyPotSSHTransport,1,192.168.56.103] NEW KEYS
+2026-01-08T09:27:34.123435Z [HoneyPotSSHTransport,1,192.168.56.103] starting service b'ssh-userauth'
+2026-01-08T09:27:34.136433Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,1,192.168.56.103] b'attacker2' trying auth b'none'
+2026-01-08T09:27:36.430333Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,1,192.168.56.103] b'attacker2' trying auth b'password'
+2026-01-08T09:27:36.431277Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,1,192.168.56.103] Could not read etc/userdb.txt, default database activated
+2026-01-08T09:27:36.432569Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,1,192.168.56.103] login attempt [b'attacker2'/b'123'] failed
+2026-01-08T09:27:37.482265Z [-] b'attacker2' failed auth b'password'
+2026-01-08T09:27:37.483351Z [-] unauthorized login: 
+2026-01-08T09:27:39.907967Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,1,192.168.56.103] b'attacker2' trying auth b'password'
+2026-01-08T09:27:39.911725Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,1,192.168.56.103] Could not read etc/userdb.txt, default database activated
+2026-01-08T09:27:39.913074Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,1,192.168.56.103] login attempt [b'attacker2'/b'345'] failed
+2026-01-08T09:27:40.992116Z [-] b'attacker2' failed auth b'password'
+2026-01-08T09:27:40.992536Z [-] unauthorized login: 
+2026-01-08T09:27:43.181939Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,1,192.168.56.103] b'attacker2' trying auth b'password'
+2026-01-08T09:27:43.184212Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,1,192.168.56.103] Could not read etc/userdb.txt, default database activated
+2026-01-08T09:27:43.186031Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,1,192.168.56.103] login attempt [b'attacker2'/b'345'] failed
+2026-01-08T09:27:44.243355Z [-] b'attacker2' failed auth b'password'
+2026-01-08T09:27:44.244551Z [-] unauthorized login: 
+2026-01-08T09:27:44.251505Z [HoneyPotSSHTransport,1,192.168.56.103] connection lost
+2026-01-08T09:27:44.251844Z [HoneyPotSSHTransport,1,192.168.56.103] Connection lost after 10 seconds
+2026-01-08T09:30:35.182289Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha1
+2026-01-08T09:30:35.182768Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha256
+2026-01-08T09:30:35.183112Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 192.168.56.103:36468 (192.168.56.101:2222) [session: 3bda9ea79704]
+2026-01-08T09:30:35.187514Z [HoneyPotSSHTransport,2,192.168.56.103] Remote SSH version: b'SSH-2.0-OpenSSH_9.9p1 Debian-3'
+2026-01-08T09:30:35.191314Z [HoneyPotSSHTransport,2,192.168.56.103] SSH client hassh fingerprint: 0babd4b68a5f3757987be75fe35ad60a
+2026-01-08T09:30:35.197044Z [HoneyPotSSHTransport,2,192.168.56.103] kex alg, key alg: b'curve25519-sha256' b'ssh-rsa'
+2026-01-08T09:30:35.197801Z [HoneyPotSSHTransport,2,192.168.56.103] outgoing: b'aes128-ctr' b'hmac-sha2-512' b'none'
+2026-01-08T09:30:35.197962Z [HoneyPotSSHTransport,2,192.168.56.103] incoming: b'aes128-ctr' b'hmac-sha2-512' b'none'
+2026-01-08T09:30:35.205855Z [HoneyPotSSHTransport,2,192.168.56.103] NEW KEYS
+2026-01-08T09:30:35.281416Z [HoneyPotSSHTransport,2,192.168.56.103] starting service b'ssh-userauth'
+2026-01-08T09:30:35.284765Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,2,192.168.56.103] b'root' trying auth b'none'
+2026-01-08T09:30:38.399425Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,2,192.168.56.103] b'root' trying auth b'password'
+2026-01-08T09:30:38.399809Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,2,192.168.56.103] Could not read etc/userdb.txt, default database activated
+2026-01-08T09:30:38.399978Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,2,192.168.56.103] login attempt [b'root'/b'345'] succeeded
+2026-01-08T09:30:38.400724Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,2,192.168.56.103] Initialized emulated server as architecture: linux-x64-lsb
+2026-01-08T09:30:38.408816Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,2,192.168.56.103] b'root' authenticated with b'password'
+2026-01-08T09:30:38.409261Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,2,192.168.56.103] starting service b'ssh-connection'
+2026-01-08T09:30:38.414952Z [SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] got channel b'session' request
+2026-01-08T09:30:38.415469Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] channel open
+2026-01-08T09:30:38.415829Z [SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] got global b'no-more-sessions@openssh.com' request
+2026-01-08T09:30:38.625115Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] pty request: b'xterm-256color' (52, 235, 0, 0)
+2026-01-08T09:30:38.625423Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] Terminal Size: 235 52
+2026-01-08T09:30:38.626680Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] request_env: b'LANG'=b'en_IN'
+2026-01-08T09:30:38.630582Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] getting shell
+2026-01-08T09:31:05.661012Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] CMD: sda
+2026-01-08T09:31:05.671277Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] Can't find command sda
+2026-01-08T09:31:05.671538Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] Command not found: sda
+2026-01-08T09:31:08.191622Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] CMD: s,sj
+2026-01-08T09:31:08.192654Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] Can't find command s,sj
+2026-01-08T09:31:08.192760Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] Command not found: s,sj
+2026-01-08T09:31:13.242959Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] CMD: whomi
+2026-01-08T09:31:13.243974Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] Can't find command whomi
+2026-01-08T09:31:13.244072Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] Command not found: whomi
+2026-01-08T09:33:38.472838Z [-] Timeout reached in HoneyPotSSHTransport
+2026-01-08T09:33:38.474213Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,2,192.168.56.103] Closing TTY Log: var/lib/cowrie/tty/e43ae8fcb883d26432ad63d708a48ebdc441a402585e4015af88c4728ed81f7e after 179 seconds
+2026-01-08T09:33:38.475249Z [HoneyPotSSHTransport,2,192.168.56.103] avatar root logging out
+2026-01-08T09:33:38.475378Z [HoneyPotSSHTransport,2,192.168.56.103] connection lost
+2026-01-08T09:33:38.475511Z [HoneyPotSSHTransport,2,192.168.56.103] Connection lost after 183 seconds
+2026-01-08T11:25:03.183089Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha1
+2026-01-08T11:25:03.234289Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha256
+2026-01-08T11:25:03.289214Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 192.168.56.103:55280 (192.168.56.101:2222) [session: 961692f5cfe8]
+2026-01-08T11:25:03.335882Z [HoneyPotSSHTransport,3,192.168.56.103] Remote SSH version: b'SSH-2.0-OpenSSH_9.9p1 Debian-3'
+2026-01-08T11:25:03.396788Z [HoneyPotSSHTransport,3,192.168.56.103] SSH client hassh fingerprint: 0babd4b68a5f3757987be75fe35ad60a
+2026-01-08T11:25:03.413927Z [HoneyPotSSHTransport,3,192.168.56.103] kex alg, key alg: b'curve25519-sha256' b'ssh-rsa'
+2026-01-08T11:25:03.416086Z [HoneyPotSSHTransport,3,192.168.56.103] outgoing: b'aes128-ctr' b'hmac-sha2-512' b'none'
+2026-01-08T11:25:03.416411Z [HoneyPotSSHTransport,3,192.168.56.103] incoming: b'aes128-ctr' b'hmac-sha2-512' b'none'
+2026-01-08T11:25:03.544354Z [HoneyPotSSHTransport,3,192.168.56.103] NEW KEYS
+2026-01-08T11:25:03.550489Z [HoneyPotSSHTransport,3,192.168.56.103] starting service b'ssh-userauth'
+2026-01-08T11:25:03.571367Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,3,192.168.56.103] b'attacker2' trying auth b'none'
+2026-01-08T11:25:14.507067Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,3,192.168.56.103] b'attacker2' trying auth b'password'
+2026-01-08T11:25:14.515002Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,3,192.168.56.103] Could not read etc/userdb.txt, default database activated
+2026-01-08T11:25:14.524428Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,3,192.168.56.103] login attempt [b'attacker2'/b'shree'] failed
+2026-01-08T11:25:15.534008Z [-] b'attacker2' failed auth b'password'
+2026-01-08T11:25:15.535034Z [-] unauthorized login: 
+2026-01-08T11:25:16.936043Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,3,192.168.56.103] b'attacker2' trying auth b'password'
+2026-01-08T11:25:16.938550Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,3,192.168.56.103] Could not read etc/userdb.txt, default database activated
+2026-01-08T11:25:16.939398Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,3,192.168.56.103] login attempt [b'attacker2'/b'sad'] failed
+2026-01-08T11:25:18.020031Z [-] b'attacker2' failed auth b'password'
+2026-01-08T11:25:18.021481Z [-] unauthorized login: 
+2026-01-08T11:25:21.066142Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,3,192.168.56.103] b'attacker2' trying auth b'password'
+2026-01-08T11:25:21.068842Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,3,192.168.56.103] Could not read etc/userdb.txt, default database activated
+2026-01-08T11:25:21.070698Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,3,192.168.56.103] login attempt [b'attacker2'/b'good'] failed
+2026-01-08T11:25:22.077832Z [-] b'attacker2' failed auth b'password'
+2026-01-08T11:25:22.078582Z [-] unauthorized login: 
+2026-01-08T11:25:22.100191Z [HoneyPotSSHTransport,3,192.168.56.103] connection lost
+2026-01-08T11:25:22.100984Z [HoneyPotSSHTransport,3,192.168.56.103] Connection lost after 18 seconds
+2026-01-08T11:26:25.496388Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha1
+2026-01-08T11:26:25.497520Z [cowrie.ssh.factory.CowrieSSHFactory] No moduli, no diffie-hellman-group-exchange-sha256
+2026-01-08T11:26:25.498456Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 192.168.56.103:58114 (192.168.56.101:2222) [session: e1c90b25c0c4]
+2026-01-08T11:26:25.509610Z [HoneyPotSSHTransport,4,192.168.56.103] Remote SSH version: b'SSH-2.0-OpenSSH_9.9p1 Debian-3'
+2026-01-08T11:26:25.516987Z [HoneyPotSSHTransport,4,192.168.56.103] SSH client hassh fingerprint: 0babd4b68a5f3757987be75fe35ad60a
+2026-01-08T11:26:25.536427Z [HoneyPotSSHTransport,4,192.168.56.103] kex alg, key alg: b'curve25519-sha256' b'ssh-rsa'
+2026-01-08T11:26:25.536899Z [HoneyPotSSHTransport,4,192.168.56.103] outgoing: b'aes128-ctr' b'hmac-sha2-512' b'none'
+2026-01-08T11:26:25.538187Z [HoneyPotSSHTransport,4,192.168.56.103] incoming: b'aes128-ctr' b'hmac-sha2-512' b'none'
+2026-01-08T11:26:25.555595Z [HoneyPotSSHTransport,4,192.168.56.103] NEW KEYS
+2026-01-08T11:26:25.600067Z [HoneyPotSSHTransport,4,192.168.56.103] starting service b'ssh-userauth'
+2026-01-08T11:26:25.604971Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,4,192.168.56.103] b'root' trying auth b'none'
+2026-01-08T11:26:28.855596Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,4,192.168.56.103] b'root' trying auth b'password'
+2026-01-08T11:26:28.856812Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,4,192.168.56.103] Could not read etc/userdb.txt, default database activated
+2026-01-08T11:26:28.858158Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,4,192.168.56.103] login attempt [b'root'/b'sindu'] succeeded
+2026-01-08T11:26:28.875803Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,4,192.168.56.103] Initialized emulated server as architecture: linux-x64-lsb
+2026-01-08T11:26:28.895320Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,4,192.168.56.103] b'root' authenticated with b'password'
+2026-01-08T11:26:28.897401Z [SSHService b'ssh-userauth' on HoneyPotSSHTransport,4,192.168.56.103] starting service b'ssh-connection'
+2026-01-08T11:26:28.907421Z [SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] got channel b'session' request
+2026-01-08T11:26:28.910094Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] channel open
+2026-01-08T11:26:28.912563Z [SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] got global b'no-more-sessions@openssh.com' request
+2026-01-08T11:26:29.952452Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] pty request: b'xterm-256color' (52, 235, 0, 0)
+2026-01-08T11:26:29.954594Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] Terminal Size: 235 52
+2026-01-08T11:26:29.965837Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] request_env: b'LANG'=b'en_IN'
+2026-01-08T11:26:29.967968Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] getting shell
+2026-01-08T11:26:30.755229Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] CMD: sad
+2026-01-08T11:26:30.760431Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] Can't find command sad
+2026-01-08T11:26:30.760977Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] Command not found: sad
+2026-01-08T11:26:32.036815Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] CMD: vsh
+2026-01-08T11:26:32.042712Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] Can't find command vsh
+2026-01-08T11:26:32.043364Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] Command not found: vsh
+2026-01-08T11:29:28.953119Z [-] Timeout reached in HoneyPotSSHTransport
+2026-01-08T11:29:28.961861Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,4,192.168.56.103] Closing TTY Log: var/lib/cowrie/tty/7352142d8e4c1ab442ce4940ec8e2471909e3abc937686e535d31e77cc7a3ee7 after 178 seconds
+2026-01-08T11:29:28.968314Z [HoneyPotSSHTransport,4,192.168.56.103] avatar root logging out
+2026-01-08T11:29:28.970047Z [HoneyPotSSHTransport,4,192.168.56.103] connection lost
+2026-01-08T11:29:28.970333Z [HoneyPotSSHTransport,4,192.168.56.103] Connection lost after 183 seconds

@@ -1,0 +1,55 @@
+Cowrie:  Used to simulate a vulnerable system (honeypot) to capture and analyze attacker behavior. 
+1. cd /home/vboxuser/cowrie – Moves to the Cowrie honeypot installation directory. 
+2. source cowrie-env/bin/activate – Activates the Python virtual environment required to run 
+Cowrie. 
+3. bin/cowrie start – Starts the Cowrie honeypot to simulate a fake vulnerable system. 
+4. tail -f var/log/cowrie/cowrie.log – Continuously monitors attacker activities recorded in 
+Cowrie logs. 
+Telegram:  Used to send real-time alerts to administrators about detected attacks or suspicious 
+activities. 
+1. cd /home/vboxuser/cowrie/cowrie-telegram – Navigates to the directory containing the 
+Cowrie Telegram alert integration. 
+2. sudo head -n 40 /home/cowrie/cowrie_telegram_alert.py – Displays the first 40 lines of the 
+Telegram alert script to review its configuration. 
+3. sudo -u cowrie python3 /home/cowrie/cowrie_telegram_alert.py – Runs the Telegram 
+alert script as the Cowrie user to send attack notifications. 
+Loki:  Used to centrally store and query logs for monitoring and security analysis. 
+1. sudo systemctl start loki – Starts the Loki service to begin collecting and 
+processing log data. 
+2. sudo systemctl status loki – Checks whether the Loki service is running 
+properly. 
+ Active:active(running) 
+ *curl http://192.168.56.101:3100/ready 
+ Ready 
+1. Data source->view configure->url->save & test 
+2. Explore ->label filters->run query 
+Promtail:  Used to collect logs from systems and forward them to Loki for processing. 
+1. docker start promtail – Starts the Promtail container to send Cowrie logs to 
+Loki. 
+2. docker run -d --name promtail  -v 
+/etc/promtail/config.yml:/etc/promtail/config.yml -v /var/log:/var/log -v 
+/home/vboxuser/cowrie/var/log/cowrie:/home/vboxuser/cowrie/var/log/cowrie 
+grafana/promtail:latest -config.file=/etc/promtail/config.yml  
+to run Promtail in a Docker container so it can collect Cowrie and system logs and 
+send them to Loki for centralized log monitoring and analysis in the cybersecurity 
+deception system. 
+3.docker logs -f promtail – Continuously displays Promtail logs to monitor log 
+forwarding in real time 
+Kali 
+ip a: to display network interface details and verify the system’s IP configuration. 
+ping -c 3 192.168.56.101: to check basic network connectivity with the target system. 
+nc -vz 192.168.56.101 2222: to test whether port 2222 is open and reachable on the target 
+host. 
+ssh -p 2222 -o PreferredAuthentications=password -o PubkeyAuthentication=no -o 
+HostKeyAlgorithms=+ssh-rsa -o PubkeyAcceptedKeyTypes=+ssh-rsa 
+attacker@192.168.56.101:  to attempt an SSH login on a non-standard port using password 
+authentication to interact with the honeypot. 
+Grafana 
+A Grafana dashboard is a visual interface that displays real-time and historical data using 
+panels like graphs, charts, gauges, and tables, helping you monitor systems, applications, 
+or security events at a glance. 
+ Dashboard – The main workspace that contains all visual panels. 
+ Panels – Individual visual elements used to display data. 
+ Data Sources – The systems from which Grafana retrieves data. 
+ Queries – Instructions used to fetch and process data from data sources. 
+ Visualizations – Graphical representations of data such as charts and graphs. 
